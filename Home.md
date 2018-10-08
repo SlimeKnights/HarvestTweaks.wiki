@@ -12,7 +12,7 @@ You can set a tool for blocks that usually don't require a tool to harvest, like
 
 The Block notation allows you to set the harvestability for all metadatas by setting the metadata to -1 or omitting it completely. The notation itself consists of 
 
-**modid:blockname:meta*
+**modid:blockname:meta**
  
 Each config file has a settings to log all changes it does, use that to debug.
 
